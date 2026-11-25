@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="avatarGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#0b1329" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Halo -->
+  <circle cx="200" cy="200" r="190" fill="#0b1120" />
+  <circle cx="200" cy="200" r="180" fill="url(#halo)" />
+
+  <!-- Outer Neon Ring -->
+  <circle cx="200" cy="200" r="170" fill="none" stroke="url(#avatarGlow)" stroke-width="4" stroke-dasharray="16 8" />
+
+  <!-- Tech Geometric Elements -->
+  <circle cx="50" cy="180" r="4" fill="#38bdf8" />
+  <circle cx="350" cy="220" r="4" fill="#818cf8" />
+  <circle cx="200" cy="30" r="5" fill="#34d399" />
+  <circle cx="200" cy="370" r="5" fill="#38bdf8" />
+
+  <!-- Developer Silhouette / Stylized Avatar -->
+  <g transform="translate(100, 70)">
+    <!-- Head -->
+    <ellipse cx="100" cy="90" rx="48" ry="58" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+    <!-- Hair / Modern cut -->
+    <path d="M 52,90 Q 50,45 100,42 Q 150,45 148,90 Q 130,55 100,56 Q 70,55 52,90 Z" fill="#38bdf8" opacity="0.9" />
+    <!-- Glasses / Modern developer specs -->
+    <rect x="68" y="84" width="26" height="18" rx="4" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+    <rect x="106" y="84" width="26" height="18" rx="4" fill="none" stroke="#38bdf8" stroke-width="2.5" />
+    <line x1="94" y1="92" x2="106" y2="92" stroke="#38bdf8" stroke-width="2.5" />
+
+    <!-- Neck & Shoulders -->
+    <rect x="85" y="145" width="30" height="25" fill="#1e293b" />
+    <!-- Hoodie / Jacket -->
+    <path d="M 15,220 C 15,175 60,165 85,165 L 115,165 C 140,165 185,175 185,220 Z" fill="#0f172a" stroke="#818cf8" stroke-width="2" />
+    <path d="M 75,165 L 100,210 L 125,165" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+  </g>
+
+  <!-- Developer Code Tag floating badge -->
+  <g transform="translate(110, 315)">
+    <rect width="180" height="34" rx="8" fill="#030712" fill-opacity="0.9" stroke="#38bdf8" stroke-width="1.5" />
+    <text x="90" y="22" font-family="'Fira Code', monospace" font-size="13" font-weight="600" fill="#38bdf8" text-anchor="middle">&lt; Sulaksan /&gt;</text>
+  </g>
+</svg>
