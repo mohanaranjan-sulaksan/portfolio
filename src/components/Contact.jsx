@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import emailjs from '@emailjs/browser';
 import { 
   Mail, 
   Phone,
@@ -36,36 +37,62 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    
-    // Simple validation
-    if (!formData.name || !formData.email || !formData.message) {
-      setFormStatus({
-        submitted: false,
-        loading: false,
-        error: 'Please fill in all required fields (Name, Email, Message).'
-      });
-      return;
-    }
+  const handleSubmit = async (e) => {
+  e.preventDefault();
 
-    setFormStatus({ loading: true, error: null, submitted: false });
+  if (!formData.name || !formData.email || !formData.message) {
+    setFormStatus({
+      submitted: false,
+      loading: false,
+      error: 'Please fill in all required fields (Name, Email, Message).'
+    });
+    return;
+  }
 
-    // Simulate sending message
-    setTimeout(() => {
-      setFormStatus({
-        loading: false,
-        submitted: true,
-        error: null
-      });
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
-      });
-    }, 800);
-  };
+  setFormStatus({
+    submitted: false,
+    loading: true,
+    error: null
+  });
+
+  try {
+    await emailjs.send(
+      'service_6av0frd',
+      'template_2c44me6',
+      {
+        name: formData.name,
+        email: formData.email,
+        title: formData.subject || 'Portfolio Contact',
+        message: formData.message
+      },
+      {
+        publicKey: 'Kuld8IHn84KjpF5qA'
+      }
+    );
+
+    setFormStatus({
+      loading: false,
+      submitted: true,
+      error: null
+    });
+
+    setFormData({
+      name: '',
+      email: '',
+      subject: '',
+      message: ''
+    });
+
+  } catch (error) {
+    console.error('EmailJS Error:', error);
+
+    setFormStatus({
+      loading: false,
+      submitted: false,
+      error: 'Message could not be sent. Please try again.'
+    });
+  }
+};
 
   return (
     <section id="contact" className="section contact-section">
