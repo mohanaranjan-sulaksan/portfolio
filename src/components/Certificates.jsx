@@ -68,19 +68,6 @@ const Certificates = () => {
           ))}
         </div>
 
-        {/* Informational Guidance Notice (Transparent & Helpful) */}
-        <div className="cert-guide-box glass-card">
-          <div className="guide-icon-wrapper">
-            <Info size={20} className="icon-cyan" />
-          </div>
-          <div className="guide-content">
-            <h4 className="guide-title">Customizing Your Verified Certificates</h4>
-            <p className="guide-desc">
-              To add your real certificate titles, issuing bodies (e.g. Coursera, HackerRank, freeCodeCamp, IEEE, University), verification URLs, and credential images, simply update the entries in <code>src/data/portfolioData.js</code>. No layout adjustments required!
-            </p>
-          </div>
-        </div>
-
       </div>
     </section>
   );
