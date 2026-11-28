@@ -113,33 +113,33 @@ export const projectsData = [
 // Certificates structure strictly adhering to: "Do not invent personal information, certificates, projects, or achievements."
 export const certificatesData = [
   {
-    id: "cert-1",
-    title: "Software Engineering / Web Development",
-    issuer: "Certified Platform / Course Provider",
-    date: "Add Completion Date",
-    credentialId: "CERT-ID-XXXXX",
-    image: "/assets/certificates/cert-placeholder.svg",
-    verifyUrl: "https://www.linkedin.com/in/mohanaranjan-sulaksan-2b41a1343/",
-    description: "Placeholder for your verified certificate in modern web architecture, JavaScript, or software engineering principles."
+    id: "hackerrank-javascript",
+    title: "JavaScript (Basic)",
+    issuer: "HackerRank",
+    date: "04 Nov, 2026",
+    credentialId: "BOF4528DE4C6",
+    image: "/assets/certificates/javascript_basic.pdf",
+    verifyUrl: "https://www.hackerrank.com/certificates/iframe/b0f4528de4c6",
+    description: "Demonstrates fundamental JavaScript programming skills."
   },
   {
-    id: "cert-2",
-    title: "Data Structures & Algorithms / Problem Solving",
-    issuer: "Verified Academy / Coding Platform",
-    date: "Add Completion Date",
-    credentialId: "CERT-ID-XXXXX",
-    image: "/assets/certificates/cert-placeholder.svg",
-    verifyUrl: "https://www.linkedin.com/in/mohanaranjan-sulaksan-2b41a1343/",
-    description: "Placeholder for your credential verifying algorithmic problem solving, algorithmic complexity analysis, and data structure implementations."
+    id: "hackerrank-java",
+    title: "Java Certificate",
+    issuer: "HackerRank",
+    date: "04 Nov, 2026",
+    credentialId: ":1C6A6AADCA6D",
+    image: "/assets/certificates/java_basic.pdf",
+    verifyUrl: "https://www.hackerrank.com/certificates/iframe/1c6a6aadca6d",
+    description: "Demonstrates Java programming knowledge."
   },
   {
-    id: "cert-3",
-    title: "Cloud & Backend Fundamentals",
-    issuer: "Cloud / Training Organization",
-    date: "Add Completion Date",
-    credentialId: "CERT-ID-XXXXX",
-    image: "/assets/certificates/cert-placeholder.svg",
-    verifyUrl: "https://www.linkedin.com/in/mohanaranjan-sulaksan-2b41a1343/",
-    description: "Placeholder for your certification in RESTful API development, database fundamentals, or cloud architecture."
-  }
+    id: "hackerrank-react",
+    title: "React Certificate",
+    issuer: "HackerRank",
+    date: "04 Nov, 2026",
+    credentialId: ":8F72BDC90774",
+    image: "/assets/certificates/react_basic.pdf",
+    verifyUrl: "https://www.hackerrank.com/certificates/iframe/8f72bdc90774",
+    description: "Demonstrates React programming knowledge."
+  },
 ];

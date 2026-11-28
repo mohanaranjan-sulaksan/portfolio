@@ -29,14 +29,13 @@ const Certificates = () => {
               
               {/* Certificate Image Frame */}
               <div className="cert-image-box">
-                <img 
-                  src={cert.image} 
-                  alt={cert.title} 
-                  className="cert-image" 
-                  loading="lazy" 
-                />
+                <iframe
+                  src={`${cert.image}#toolbar=0&navpanes=0`}
+                  title={cert.title}
+                  className="cert-image"
+                ></iframe>
                 <div className="cert-badge-overlay">
-                  <span className="cert-tag">Credential Placeholder</span>
+                  <span className="cert-tag">Verified Certificate</span>
                 </div>
               </div>
 
